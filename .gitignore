@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -155,3 +156,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+=======
+node_modules
+dist
+.env
+.env.local
+coverage
+*.log
+>>>>>>> 9ded0ab (initial commit)
